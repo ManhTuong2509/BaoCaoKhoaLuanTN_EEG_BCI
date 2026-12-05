@@ -1,0 +1,59 @@
+id,luot_thu,doi_tuong,nhan_that,lop_du_doan,dung,do_tin_cay,hien_thi,nhu_cau,t_suy_luan_ms,t_xu_ly_ms,t_den_may_chu_ms
+1,48,3,Lưỡi,Hai chân,False,0.3525,False,Chưa xác định,32.8,34.4,48.4
+2,49,3,Hai chân,Tay trái,False,0.4971,False,Chưa xác định,27.7,28.9,39.2
+3,50,3,Tay phải,Tay phải,True,0.8391,True,Cần đi vệ sinh,40.4,42.3,65.3
+4,51,3,Tay trái,Tay trái,True,0.9058,True,Cần uống nước,30.6,33.9,41.6
+5,52,3,Tay trái,Tay trái,True,0.6965,True,Cần uống nước,30.4,31.4,55.9
+6,53,3,Tay phải,Tay phải,True,0.9736,True,Cần đi vệ sinh,29.2,33.2,55.7
+7,54,3,Hai chân,Hai chân,True,0.7684,True,Cần hỗ trợ,30.2,32.8,64.6
+8,55,3,Lưỡi,Lưỡi,True,0.8518,True,Điều khiển thiết bị,52.2,58.1,125.6
+9,56,3,Tay phải,Tay phải,True,0.9503,True,Cần đi vệ sinh,32.3,34.8,44.4
+10,57,3,Hai chân,Hai chân,True,0.54,False,Chưa xác định,28.2,30.6,43.0
+11,58,3,Tay trái,Tay trái,True,0.702,True,Cần uống nước,28.9,30.9,49.0
+12,59,3,Tay trái,Tay trái,True,0.9306,True,Cần uống nước,29.6,32.2,42.8
+13,60,3,Tay trái,Tay trái,True,0.8598,True,Cần uống nước,39.4,42.3,51.7
+14,61,3,Lưỡi,Lưỡi,True,0.9124,True,Điều khiển thiết bị,26.5,27.7,51.9
+15,62,3,Tay phải,Tay phải,True,0.9435,True,Cần đi vệ sinh,28.6,29.9,83.2
+16,63,3,Tay phải,Tay phải,True,0.9635,True,Cần đi vệ sinh,37.0,38.3,48.5
+17,64,3,Tay trái,Tay trái,True,0.9706,True,Cần uống nước,31.7,34.0,58.4
+18,65,3,Tay trái,Tay trái,True,0.7809,True,Cần uống nước,30.3,32.8,41.2
+19,66,3,Hai chân,Hai chân,True,0.8167,True,Cần hỗ trợ,55.0,64.2,94.1
+20,67,3,Tay trái,Tay trái,True,0.7437,True,Cần uống nước,24.8,26.2,51.5
+21,68,3,Tay phải,Tay phải,True,0.8949,True,Cần đi vệ sinh,30.5,32.1,40.5
+22,69,3,Lưỡi,Tay phải,False,0.5754,False,Chưa xác định,37.1,38.9,75.9
+23,70,3,Lưỡi,Lưỡi,True,0.9873,True,Điều khiển thiết bị,36.3,39.5,47.2
+24,71,3,Hai chân,Hai chân,True,0.915,True,Cần hỗ trợ,29.4,31.6,41.2
+25,72,3,Tay trái,Tay trái,True,0.9501,True,Cần uống nước,27.2,29.3,52.3
+26,73,3,Lưỡi,Lưỡi,True,0.9903,True,Điều khiển thiết bị,33.4,35.9,49.1
+27,74,3,Lưỡi,Lưỡi,True,0.9051,True,Điều khiển thiết bị,30.6,33.5,63.8
+28,75,3,Tay phải,Tay phải,True,0.9504,True,Cần đi vệ sinh,27.8,29.8,60.3
+29,76,3,Lưỡi,Lưỡi,True,0.9976,True,Điều khiển thiết bị,36.0,40.0,75.2
+30,77,3,Lưỡi,Lưỡi,True,0.9618,True,Điều khiển thiết bị,28.8,31.4,39.5
+31,78,3,Tay phải,Tay phải,True,0.9737,True,Cần đi vệ sinh,28.0,29.5,39.2
+32,79,3,Tay trái,Tay trái,True,0.9678,True,Cần uống nước,29.7,32.5,44.6
+33,80,3,Tay phải,Tay phải,True,0.9693,True,Cần đi vệ sinh,30.0,33.3,43.0
+34,81,3,Hai chân,Hai chân,True,0.8991,True,Cần hỗ trợ,41.0,45.2,55.3
+35,82,3,Hai chân,Hai chân,True,0.9412,True,Cần hỗ trợ,29.9,33.4,66.4
+36,83,3,Hai chân,Hai chân,True,0.9501,True,Cần hỗ trợ,28.5,31.2,41.5
+37,84,3,Lưỡi,Lưỡi,True,0.9015,True,Điều khiển thiết bị,31.8,34.6,56.4
+38,85,3,Hai chân,Hai chân,True,0.9758,True,Cần hỗ trợ,23.1,24.7,33.5
+39,86,3,Tay trái,Tay trái,True,0.9023,True,Cần uống nước,35.4,38.4,72.7
+40,87,3,Lưỡi,Lưỡi,True,0.9895,True,Điều khiển thiết bị,40.4,43.1,54.3
+41,88,3,Tay phải,Tay phải,True,0.9095,True,Cần đi vệ sinh,38.2,41.7,51.6
+42,89,3,Hai chân,Hai chân,True,0.6906,True,Cần hỗ trợ,29.6,31.9,58.4
+43,90,3,Tay phải,Tay phải,True,0.9448,True,Cần đi vệ sinh,29.3,32.5,54.3
+44,91,3,Hai chân,Hai chân,True,0.9242,True,Cần hỗ trợ,18.4,21.5,47.3
+45,92,3,Lưỡi,Lưỡi,True,0.9031,True,Điều khiển thiết bị,39.0,41.4,66.8
+46,93,3,Tay phải,Tay phải,True,0.8968,True,Cần đi vệ sinh,32.0,34.2,57.8
+47,94,3,Hai chân,Tay phải,False,0.6977,True,Cần đi vệ sinh,19.7,21.0,30.9
+48,95,3,Tay trái,Tay trái,True,0.9151,True,Cần uống nước,29.9,32.6,51.3
+49,96,3,Tay trái,Tay trái,True,0.8648,True,Cần uống nước,29.8,30.8,38.4
+50,97,3,Tay trái,Tay trái,True,0.8559,True,Cần uống nước,25.4,26.5,34.7
+1,48,3,Lưỡi,Hai chân,False,0.3525,False,Chưa xác định,26.0,29.2,56.5
+2,49,3,Hai chân,Tay trái,False,0.4971,False,Chưa xác định,34.1,36.0,46.8
+3,50,3,Tay phải,Tay phải,True,0.8391,True,Cần đi vệ sinh,29.6,31.7,55.4
+4,51,3,Tay trái,Tay trái,True,0.9058,True,Cần uống nước,33.8,36.4,46.5
+5,52,3,Tay trái,Tay trái,True,0.6965,True,Cần uống nước,31.2,33.0,41.6
+6,53,3,Tay phải,Tay phải,True,0.9736,True,Cần đi vệ sinh,31.8,34.0,68.7
+7,54,3,Hai chân,Hai chân,True,0.7684,True,Cần hỗ trợ,29.2,34.5,68.3
+8,55,3,Lưỡi,Lưỡi,True,0.8518,True,Điều khiển thiết bị,12.3,13.5,39.1

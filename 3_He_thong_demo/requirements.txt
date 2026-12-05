@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.29
+numpy>=1.26
+requests>=2.31
+scipy>=1.11
+safetensors>=0.4
+# PyTorch bản CPU (đủ cho EEGNet, ~200 MB). Cài riêng:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu

@@ -1,0 +1,59 @@
+id,t_luu,doi_tuong,mo_hinh,luot_thu,k,do_tin_cay,hien_thi,nhu_cau
+1,1796436767.9277067,3,EEGNet+EA thời gian thực,48,2,0.3525,False,Chưa xác định
+2,1796436778.5082955,3,EEGNet+EA thời gian thực,49,0,0.4971,False,Chưa xác định
+3,1796436789.1053653,3,EEGNet+EA thời gian thực,50,1,0.8391,True,Cần đi vệ sinh
+4,1796436799.6825469,3,EEGNet+EA thời gian thực,51,0,0.9058,True,Cần uống nước
+5,1796436810.2709763,3,EEGNet+EA thời gian thực,52,0,0.6965,True,Cần uống nước
+6,1796436820.862081,3,EEGNet+EA thời gian thực,53,1,0.9736,True,Cần đi vệ sinh
+7,1796436831.47081,3,EEGNet+EA thời gian thực,54,2,0.7684,True,Cần hỗ trợ
+8,1796436842.1357672,3,EEGNet+EA thời gian thực,55,3,0.8518,True,Điều khiển thiết bị
+9,1796436850.889605,3,EEGNet+EA thời gian thực,56,1,0.9503,True,Cần đi vệ sinh
+10,1796436861.4666224,3,EEGNet+EA thời gian thực,57,2,0.54,False,Chưa xác định
+11,1796436872.063501,3,EEGNet+EA thời gian thực,58,0,0.702,True,Cần uống nước
+12,1796436882.6471486,3,EEGNet+EA thời gian thực,59,0,0.9306,True,Cần uống nước
+13,1796436893.2386193,3,EEGNet+EA thời gian thực,60,0,0.8598,True,Cần uống nước
+14,1796436903.836276,3,EEGNet+EA thời gian thực,61,3,0.9124,True,Điều khiển thiết bị
+15,1796436915.425491,3,EEGNet+EA thời gian thực,62,1,0.9435,True,Cần đi vệ sinh
+16,1796436926.0172122,3,EEGNet+EA thời gian thực,63,1,0.9635,True,Cần đi vệ sinh
+17,1796436936.6149404,3,EEGNet+EA thời gian thực,64,0,0.9706,True,Cần uống nước
+18,1796436947.1963332,3,EEGNet+EA thời gian thực,65,0,0.7809,True,Cần uống nước
+19,1796436957.8326762,3,EEGNet+EA thời gian thực,66,2,0.8167,True,Cần hỗ trợ
+20,1796436968.4269404,3,EEGNet+EA thời gian thực,67,0,0.7437,True,Cần uống nước
+21,1796436979.0004601,3,EEGNet+EA thời gian thực,68,1,0.8949,True,Cần đi vệ sinh
+22,1796436989.6135554,3,EEGNet+EA thời gian thực,69,1,0.5754,False,Chưa xác định
+23,1796437000.203702,3,EEGNet+EA thời gian thực,70,3,0.9873,True,Điều khiển thiết bị
+24,1796437014.3304636,3,EEGNet+EA thời gian thực,71,2,0.915,True,Cần hỗ trợ
+25,1796437024.9117408,3,EEGNet+EA thời gian thực,72,0,0.9501,True,Cần uống nước
+26,1796437035.5030422,3,EEGNet+EA thời gian thực,73,3,0.9903,True,Điều khiển thiết bị
+27,1796437046.2486954,3,EEGNet+EA thời gian thực,74,3,0.9051,True,Điều khiển thiết bị
+28,1796437073.5236146,3,EEGNet+EA thời gian thực,75,1,0.9504,True,Cần đi vệ sinh
+29,1796437084.1403873,3,EEGNet+EA thời gian thực,76,3,0.9976,True,Điều khiển thiết bị
+30,1796437093.5268285,3,EEGNet+EA thời gian thực,77,3,0.9618,True,Điều khiển thiết bị
+31,1796437103.9068284,3,EEGNet+EA thời gian thực,78,1,0.9737,True,Cần đi vệ sinh
+32,1796437114.489974,3,EEGNet+EA thời gian thực,79,0,0.9678,True,Cần uống nước
+33,1796437125.0796056,3,EEGNet+EA thời gian thực,80,1,0.9693,True,Cần đi vệ sinh
+34,1796437135.6731532,3,EEGNet+EA thời gian thực,81,2,0.8991,True,Cần hỗ trợ
+35,1796437146.2768981,3,EEGNet+EA thời gian thực,82,2,0.9412,True,Cần hỗ trợ
+36,1796437156.8643773,3,EEGNet+EA thời gian thực,83,2,0.9501,True,Cần hỗ trợ
+37,1796437167.4634748,3,EEGNet+EA thời gian thực,84,3,0.9015,True,Điều khiển thiết bị
+38,1796437178.4671228,3,EEGNet+EA thời gian thực,85,2,0.9758,True,Cần hỗ trợ
+39,1796437189.0770733,3,EEGNet+EA thời gian thực,86,0,0.9023,True,Cần uống nước
+40,1796437199.672987,3,EEGNet+EA thời gian thực,87,3,0.9895,True,Điều khiển thiết bị
+41,1796437209.765537,3,EEGNet+EA thời gian thực,88,1,0.9095,True,Cần đi vệ sinh
+42,1796437220.3581302,3,EEGNet+EA thời gian thực,89,2,0.6906,True,Cần hỗ trợ
+43,1796437230.949151,3,EEGNet+EA thời gian thực,90,1,0.9448,True,Cần đi vệ sinh
+44,1796437241.5307662,3,EEGNet+EA thời gian thực,91,2,0.9242,True,Cần hỗ trợ
+45,1796437252.1396084,3,EEGNet+EA thời gian thực,92,3,0.9031,True,Điều khiển thiết bị
+46,1796437260.6414814,3,EEGNet+EA thời gian thực,93,1,0.8968,True,Cần đi vệ sinh
+47,1796437271.220035,3,EEGNet+EA thời gian thực,94,1,0.6977,True,Cần đi vệ sinh
+48,1796437281.8146474,3,EEGNet+EA thời gian thực,95,0,0.9151,True,Cần uống nước
+49,1796437292.393046,3,EEGNet+EA thời gian thực,96,0,0.8648,True,Cần uống nước
+50,1796437302.971075,3,EEGNet+EA thời gian thực,97,0,0.8559,True,Cần uống nước
+1,1796437866.6531775,3,EEGNet+EA thời gian thực,48,2,0.3525,False,Chưa xác định
+2,1796437988.5717697,3,EEGNet+EA thời gian thực,49,0,0.4971,False,Chưa xác định
+3,1796437998.512283,3,EEGNet+EA thời gian thực,50,1,0.8391,True,Cần đi vệ sinh
+4,1796438065.561072,3,EEGNet+EA thời gian thực,51,0,0.9058,True,Cần uống nước
+5,1796438074.9499776,3,EEGNet+EA thời gian thực,52,0,0.6965,True,Cần uống nước
+6,1796438083.5011292,3,EEGNet+EA thời gian thực,53,1,0.9736,True,Cần đi vệ sinh
+7,1796438091.1321306,3,EEGNet+EA thời gian thực,54,2,0.7684,True,Cần hỗ trợ
+8,1796438244.865115,3,EEGNet+EA thời gian thực,55,3,0.8518,True,Điều khiển thiết bị

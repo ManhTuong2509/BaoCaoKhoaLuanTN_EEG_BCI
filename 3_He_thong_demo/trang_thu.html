@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trang thử hệ thống</title>
+<style>
+  :root { --nen:#f4f6fa; --the:#fff; --chu:#1b2430; --phu:#5b6675; --xanh:#1f5fbf; --do:#c62828; --vang:#9a6b00; }
+  body { margin:0; font-family: system-ui, "Segoe UI", sans-serif; background:var(--nen); color:var(--chu); }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; display:grid; gap:16px; }
+  .the { background:var(--the); border-radius:14px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  #nhucau { text-align:center; padding:28px 16px; }
+  #icon { font-size:96px; line-height:1.1; }
+  #ten { font-size:30px; font-weight:700; margin-top:8px; }
+  #phu { color:var(--phu); margin-top:6px; }
+  .khan_cap #ten { color:var(--do); } .chua_xac_dinh #ten { color:var(--vang); }
+  table { width:100%; border-collapse:collapse; font-size:14px; } td,th { padding:6px; border-bottom:1px solid #e5e8ee; text-align:left; }
+  button { font-size:16px; padding:10px 14px; border-radius:10px; border:1px solid #c9d1dc; background:#fff; cursor:pointer; }
+  .hang { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .cham { width:10px; height:10px; border-radius:50%; display:inline-block; background:#aaa; }
+</style>
+</head>
+<body>
+<main>
+  <div class="the hang"><span class="cham" id="ketnoi"></span><span id="trangthai">Đang kết nối…</span></div>
+  <div class="the" id="nhucau"><div id="icon">⌛</div><div id="ten">Đang chờ kết quả</div><div id="phu"></div></div>
+  <div class="the" id="iot" hidden>
+    <b>Điều khiển thiết bị (IoT mô phỏng)</b>
+    <div class="hang" style="margin-top:10px">
+      <button onclick="gui('den','bat')">Bật đèn</button><button onclick="gui('den','tat')">Tắt đèn</button>
+      <button onclick="gui('quat','bat')">Bật quạt</button><button onclick="gui('quat','tat')">Tắt quạt</button>
+    </div>
+    <div id="iotkq" style="margin-top:8px;color:var(--phu)"></div>
+  </div>
+  <div class="the"><b>Lịch sử</b><table><thead><tr><th>#</th><th>Nhu cầu</th><th>Độ tin cậy</th><th>Độ trễ hiển thị</th></tr></thead><tbody id="ls"></tbody></table></div>
+</main>
+<script>
+const ICON = { ly_nuoc:"🥤", nha_ve_sinh:"🚻", chuong_bao:"🔔", bong_den:"💡", dau_hoi:"❓" };
+const IOT = location.protocol + "//" + location.hostname + ":8001";
+let idCuoi = 0;
+async function hoi() {
+  try {
+    const r = await (await fetch("/api/moi-nhat")).json();
+    document.getElementById("ketnoi").style.background = "#2e7d32";
+    document.getElementById("trangthai").textContent = "Đã kết nối máy chủ";
+    if (r.co_ket_qua && r.id !== idCuoi) {
+      idCuoi = r.id;
+      const the = document.getElementById("nhucau"); the.className = "the " + r.muc_do;
+      document.getElementById("icon").textContent = ICON[r.bieu_tuong] || "❓";
+      document.getElementById("ten").textContent = r.nhu_cau;
+      document.getElementById("phu").textContent = `Lượt thử ${r.luot_thu} · độ tin cậy ${(r.do_tin_cay*100).toFixed(0)}%` + (r.hien_thi ? "" : " · đề nghị thực hiện lại");
+      document.getElementById("iot").hidden = r.lenh_iot !== "mo_nhom_lenh";
+      await new Promise(requestAnimationFrame);            // chờ trình duyệt vẽ xong rồi mới xác nhận
+      await fetch("/api/xac-nhan-hien-thi", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ id:r.id, thiet_bi:"web" }) });
+      lichSu();
+    }
+  } catch (e) {
+    document.getElementById("ketnoi").style.background = "#c62828";
+    document.getElementById("trangthai").textContent = "Mất kết nối máy chủ";
+  }
+}
+async function lichSu() {
+  const ds = await (await fetch("/api/lich-su?so_luong=10")).json();
+  document.getElementById("ls").innerHTML = ds.map(b => `<tr><td>${b.id}</td><td>${ICON[b.bieu_tuong]||""} ${b.nhu_cau}</td><td>${(b.do_tin_cay*100).toFixed(0)}%</td><td>${b.do_tre_ms ?? "–"} ms</td></tr>`).join("");
+}
+async function gui(thiet_bi, hanh_dong) {
+  const t0 = performance.now();
+  try {
+    const r = await (await fetch(IOT + "/api/lenh", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ thiet_bi, hanh_dong, nguon:"web", id_ket_qua:idCuoi }) })).json();
+    document.getElementById("iotkq").textContent = `${r.thong_bao} · đèn: ${r.trang_thai.den}, quạt: ${r.trang_thai.quat} · khứ hồi ${(performance.now()-t0).toFixed(0)} ms`;
+  } catch (e) { document.getElementById("iotkq").textContent = "Không kết nối được mô-đun IoT (cổng 8001)"; }
+}
+setInterval(hoi, 1000); hoi();
+</script>
+</body>
+</html>

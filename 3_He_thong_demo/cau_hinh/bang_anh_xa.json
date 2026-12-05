@@ -1,0 +1,11 @@
+{
+  "_ghi_chu": "Bảng ánh xạ 𝒜 (Bảng 5.1). Thứ tự lớp trùng với thứ tự cột xác suất khi huấn luyện: 0 tay trái, 1 tay phải, 2 hai chân, 3 lưỡi. Sửa tệp này để đổi nhu cầu mà không cần huấn luyện lại mô hình.",
+  "nguong_rho": 0.6,
+  "lop": [
+    {"k": 0, "lop": "Tay trái", "nhu_cau": "Cần uống nước",       "bieu_tuong": "ly_nuoc",     "muc_do": "binh_thuong", "lenh_iot": null},
+    {"k": 1, "lop": "Tay phải", "nhu_cau": "Cần đi vệ sinh",      "bieu_tuong": "nha_ve_sinh", "muc_do": "binh_thuong", "lenh_iot": null},
+    {"k": 2, "lop": "Hai chân", "nhu_cau": "Cần hỗ trợ",          "bieu_tuong": "chuong_bao",  "muc_do": "khan_cap",    "lenh_iot": null},
+    {"k": 3, "lop": "Lưỡi",     "nhu_cau": "Điều khiển thiết bị", "bieu_tuong": "bong_den",    "muc_do": "binh_thuong", "lenh_iot": "mo_nhom_lenh"}
+  ],
+  "chua_xac_dinh": {"nhu_cau": "Chưa xác định", "bieu_tuong": "dau_hoi", "muc_do": "chua_xac_dinh", "lenh_iot": null}
+}

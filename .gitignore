@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dữ liệu EEG gốc và tệp sinh ra khi chạy demo (tải lại được)
+*.mat
+*.gdf
+3_He_thong_demo/du_lieu/
+*.log
+
+# Android
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+*.apk
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
